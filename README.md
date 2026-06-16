@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**dmondragonn/dmondragonn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Duván**, a Systems and Computer Engineering student at the **National University of Colombia**.
 
-Here are some ideas to get you started:
+I enjoy building software that solves real-world problems and understanding how systems work behind the scenes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm interested in **Cloud Computing**, **DevOps**, **Backend Engineering**, and **AI-powered applications**.
+
+I've worked on projects ranging from academic management platforms and healthcare systems to cloud-native applications that combine artificial intelligence, automation, and distributed systems.
+
+If a project gives me the opportunity to learn something new, chances are I'll spend way too much time working on it.
+
+### 🚀 Current Goal
+
+Become a Cloud/DevOps Engineer and contribute to building reliable, scalable cloud-native platforms.
+
+### Currently
+
+* 🎓 Finishing my Systems and Computer Engineering degree
+* ☁️ Learning cloud-native technologies
+* 🎮 Trying to get out of Gold in Overwatch
+* 📚 Reading about whatever catches my curiosity this week
+
+> "Build it. Automate it. Scale it."
