@@ -20,7 +20,7 @@ Become a Cloud/DevOps Engineer and contribute to building reliable, scalable clo
 * ☁️ Learning cloud-native technologies
 * 🎮 Trying to get out of Gold in Overwatch
 * 📚 Reading about whatever catches my curiosity this week
-* 
+
 ### 🧰 My Toolbox
 
 <p align="left">
